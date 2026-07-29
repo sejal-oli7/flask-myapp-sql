@@ -20,6 +20,6 @@ def home():
     cursor = connection.cursor()
     cursor.execute("SELECT NOW();")
     result = cursor.fetchone()
-    return f"MySQL Connected! Current Time: {result[0]}"
+    return f"MySQL Connected! Current Time: {result[0]} Sejal oli"
 
 app.run(host="0.0.0.0", port=5000)
